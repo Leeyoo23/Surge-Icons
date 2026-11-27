@@ -22,7 +22,7 @@ h1{font-size:18px;font-weight:700;margin:0;letter-spacing:-.02em;white-space:now
 .controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .pill-group{display:inline-flex;background:var(--card);border:1px solid var(--border);padding:2px;border-radius:999px}
 .pill-group button{border:none;background:transparent;color:var(--sub);font-size:12px;font-weight:500;padding:5px 12px;border-radius:999px;cursor:pointer;transition:.15s}
-.pill-group button.active{background:var(--accent);color:#fff}
+.pill-group button.active{background:var(--chip);color:var(--text);box-shadow:var(--shadow)}
 .tab-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:0;flex-wrap:wrap}
 .search-wrap{position:relative;flex:0 0 360px;width:360px}
 @media(max-width:767px){.search-wrap{flex:1 1 100%;width:100%}}
@@ -35,9 +35,26 @@ h1{font-size:18px;font-weight:700;margin:0;letter-spacing:-.02em;white-space:now
 .clear-btn.show{display:inline-flex}
 .tabs{display:flex;gap:8px;overflow-x:auto;flex:1;min-width:0;padding:0;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tab{flex:0 0 auto;border:1px solid var(--border);background:var(--card);color:var(--text);padding:7px 13px;border-radius:999px;font-size:13px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.15s}
-.tab.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.tab{position:relative;overflow:hidden;flex:0 0 auto;border:1px solid var(--border);background:var(--card);color:var(--text);padding:7px 13px;border-radius:999px;font-size:13px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.15s}
+.tab.active{background:#000;border-color:rgba(255,255,255,.18);color:#fff}
+.tab .tab-label{position:relative;z-index:3;display:inline-flex;align-items:center;gap:6px}
+.tab.active .tab-label{text-shadow:0 0 8px rgba(0,0,0,.65)}
 .tab .cnt{font-size:11px;opacity:.75}
+.tab-flow{position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;pointer-events:none;transform:scale(1.15)}
+.tab-flow i{position:absolute;width:44px;height:44px;border-radius:50%;filter:blur(10px);opacity:.95}
+.tab-flow .c1{background:#02defc;animation:flow1 6s ease-in-out infinite alternate}
+.tab-flow .c2{background:#7ffe00;animation:flow2 7s ease-in-out infinite alternate}
+.tab-flow .c3{background:#fdf301;animation:flow3 6.5s ease-in-out infinite alternate}
+.tab-flow .c4{background:#f66315;animation:flow4 7.5s ease-in-out infinite alternate}
+.tab-flow .c5{background:#fc0197;animation:flow5 6.8s ease-in-out infinite alternate}
+.tab-flow .c6{background:#fe9efb;animation:flow6 7.2s ease-in-out infinite alternate}
+.tab-glass{position:absolute;inset:0;z-index:2;border-radius:inherit;background:radial-gradient(103.46% 134.6% at 64.66% 50%,rgba(217,217,217,0) 27.37%,rgba(217,217,217,.28));pointer-events:none}
+@keyframes flow1{0%{transform:translate(-34px,-12px)}50%{transform:translate(18px,10px)}100%{transform:translate(36px,-8px)}}
+@keyframes flow2{0%{transform:translate(30px,12px)}50%{transform:translate(-16px,-10px)}100%{transform:translate(-36px,10px)}}
+@keyframes flow3{0%{transform:translate(-14px,14px)}50%{transform:translate(26px,-12px)}100%{transform:translate(-22px,-8px)}}
+@keyframes flow4{0%{transform:translate(24px,-14px)}50%{transform:translate(-24px,12px)}100%{transform:translate(14px,14px)}}
+@keyframes flow5{0%{transform:translate(-28px,6px)}50%{transform:translate(10px,-14px)}100%{transform:translate(32px,8px)}}
+@keyframes flow6{0%{transform:translate(8px,-10px)}50%{transform:translate(-30px,8px)}100%{transform:translate(-8px,14px)}}
 .meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 12px;font-size:12px;color:var(--sub);flex-wrap:wrap}
 .meta a{color:var(--accent);text-decoration:none}
 .meta-actions{display:inline-flex;align-items:center}
@@ -209,9 +226,11 @@ function renderTabs() {
   tabsEl.innerHTML = '';
   LIBS.forEach(lib => {
     const btn = document.createElement('button');
-    btn.className = 'tab' + (!isSearching && lib.id === activeId ? ' active' : '');
+    const isActive = !isSearching && lib.id === activeId;
+    btn.className = 'tab' + (isActive ? ' active' : '');
     const cnt = cache[lib.id] ? ' <span class="cnt">' + cache[lib.id].icons.length + '</span>' : '';
-    btn.innerHTML = lib.label + cnt;
+    const flow = isActive ? '<span class="tab-flow"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i><i class="c6"></i></span><span class="tab-glass"></span>' : '';
+    btn.innerHTML = flow + '<span class="tab-label">' + lib.label + cnt + '</span>';
     if (lib.url) btn.title = '双击复制库 URL：' + lib.url;
     btn.ondblclick = () => { if (lib.url) copyText(lib.url, lib.label + ' 图标库 URL'); };
     btn.onclick = () => {
