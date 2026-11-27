@@ -19,24 +19,24 @@ header .wrap{padding:20px 16px}
 main .wrap{padding-top:20px;padding-bottom:12px}
 .top-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 h1{font-size:18px;font-weight:700;margin:0;letter-spacing:-.02em;white-space:nowrap}
-.controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.pill-group{display:inline-flex;background:var(--card);border:1px solid var(--border);padding:2px;border-radius:999px}
-.pill-group button{border:none;background:transparent;color:var(--sub);font-size:12px;font-weight:500;padding:5px 12px;border-radius:999px;cursor:pointer;transition:.15s}
+.controls{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.pill-group{display:inline-flex;align-items:center;height:28px;background:var(--card);border:1px solid var(--border);padding:2px;border-radius:999px}
+.pill-group button{border:none;background:transparent;color:var(--sub);font-size:12px;font-weight:500;height:100%;padding:0 16px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;transition:.15s}
 .pill-group button.active{background:var(--chip);color:var(--text);box-shadow:var(--shadow)}
 .tab-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:0;flex-wrap:wrap}
 .search-wrap{position:relative;flex:0 0 360px;width:360px}
 @media(max-width:767px){.search-wrap{flex:1 1 100%;width:100%}}
-.search-icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--sub);pointer-events:none}
-.search-input{width:100%;height:36px;padding:0 34px 0 36px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--text);font-size:13px;outline:none;transition:border-color .15s,box-shadow .15s;-webkit-appearance:none}
+.search-icon{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--sub);pointer-events:none}
+.search-input{width:100%;height:48px;padding:0 40px 0 42px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--text);font-size:13px;outline:none;transition:border-color .15s,box-shadow .15s;-webkit-appearance:none}
 .search-input::placeholder{color:var(--sub)}
 .search-input:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
 .search-input::-webkit-search-cancel-button{display:none}
-.clear-btn{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:24px;height:24px;border:none;border-radius:999px;background:var(--chip);color:var(--sub);font-size:14px;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center}
+.clear-btn{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:24px;height:24px;border:none;border-radius:999px;background:var(--chip);color:var(--sub);font-size:14px;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center}
 .clear-btn.show{display:inline-flex}
-.tabs{display:flex;gap:8px;overflow-x:auto;flex:1;min-width:0;padding:0;scrollbar-width:none}
+.tabs{display:flex;gap:16px;overflow-x:auto;flex:1;min-width:0;padding:0;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tab{position:relative;overflow:hidden;flex:0 0 auto;border:1px solid var(--border);background:var(--card);color:var(--text);padding:7px 13px;border-radius:999px;font-size:13px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.15s}
-.tab.active{background:#000;border-color:rgba(255,255,255,.18);color:#fff}
+.tab{position:relative;overflow:hidden;flex:0 0 auto;height:48px;border:1px solid var(--border);background:var(--card);color:var(--text);padding:0 20px;border-radius:999px;font-size:13px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.15s}
+.tab.active{background:#000;border-color:rgba(255,255,255,.18);color:#fff;font-weight:700}
 .tab .tab-label{position:relative;z-index:3;display:inline-flex;align-items:center;gap:6px}
 .tab.active .tab-label{text-shadow:0 0 8px rgba(0,0,0,.65)}
 .tab .cnt{font-size:11px;opacity:.75}
