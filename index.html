@@ -9,25 +9,13 @@
 <style>
 :root{--bg:#0b0c10;--card:rgba(26,28,34,.68);--text:#f5f5f7;--sub:#a1a1aa;--border:rgba(255,255,255,.1);--accent:#2997ff;--chip:rgba(255,255,255,.12);--tile:transparent;--shadow:0 4px 16px rgba(0,0,0,.22)}
 [data-theme="light"]{--bg:#f6f7fb;--card:rgba(255,255,255,.72);--text:#1d1d1f;--sub:#6e6e73;--border:rgba(0,0,0,.08);--accent:#0071e3;--chip:rgba(0,0,0,.07);--tile:transparent;--shadow:0 4px 16px rgba(0,0,0,.05)}
+[data-theme="light"] body{background:linear-gradient(135deg,rgba(2,222,252,.09) 0%,rgba(127,254,0,.06) 25%,rgba(253,243,1,.06) 50%,rgba(246,99,21,.07) 75%,rgba(252,1,151,.09) 100%),#f2f4f8}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;margin:0;overflow:hidden}
-body{display:flex;flex-direction:column;height:100dvh;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif;line-height:1.4}
+body{display:flex;flex-direction:column;height:100dvh;background:linear-gradient(135deg,rgba(2,222,252,.11) 0%,rgba(127,254,0,.07) 25%,rgba(253,243,1,.06) 50%,rgba(246,99,21,.09) 75%,rgba(252,1,151,.12) 100%),#090a0d;color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif;line-height:1.4}
 header{position:relative;flex:0 0 auto;z-index:20;background:color-mix(in srgb,var(--bg) 68%,transparent);backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%);border-bottom:1px solid var(--border)}
 main{position:relative;z-index:1;flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:64px}
-.ambient-bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.ambient-bg i{position:absolute;border-radius:50%;filter:blur(110px);opacity:.24;will-change:transform}
-[data-theme="light"] .ambient-bg i{opacity:.18}
-.ambient-bg .a1{width:46vw;height:46vw;max-width:640px;max-height:640px;background:#02defc;top:-14%;left:-8%;animation:amb1 20s ease-in-out infinite alternate}
-.ambient-bg .a2{width:42vw;height:42vw;max-width:580px;max-height:580px;background:#7ffe00;top:12%;right:-10%;animation:amb2 24s ease-in-out infinite alternate}
-.ambient-bg .a3{width:40vw;height:40vw;max-width:560px;max-height:560px;background:#fc0197;bottom:-16%;left:18%;animation:amb3 22s ease-in-out infinite alternate}
-.ambient-bg .a4{width:38vw;height:38vw;max-width:520px;max-height:520px;background:#f66315;bottom:10%;right:14%;animation:amb4 26s ease-in-out infinite alternate}
-.ambient-bg .a5{width:34vw;height:34vw;max-width:480px;max-height:480px;background:#fdf301;top:38%;left:36%;opacity:.14;animation:amb5 28s ease-in-out infinite alternate}
-[data-theme="light"] .ambient-bg .a5{opacity:.11}
-@keyframes amb1{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(12vw,10vh,0) scale(1.12)}}
-@keyframes amb2{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(-14vw,14vh,0) scale(1.08)}}
-@keyframes amb3{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(14vw,-12vh,0) scale(1.15)}}
-@keyframes amb4{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(-10vw,-14vh,0) scale(1.1)}}
-@keyframes amb5{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(-8vw,8vh,0) scale(1.18)}}
+
 .wrap{width:100%;max-width:1440px;margin:0 auto;padding:0 16px}
 header .wrap{padding:24px 16px}
 main .wrap{padding-top:22px;padding-bottom:22px}
@@ -100,7 +88,6 @@ h1{font-size:20px;font-weight:700;margin:0;letter-spacing:-.02em;white-space:now
 </style>
 </head>
 <body>
-<div class="ambient-bg" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i><i class="a4"></i><i class="a5"></i></div>
 <header>
   <div class="wrap">
     <div class="top-row">
