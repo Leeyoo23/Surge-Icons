@@ -20,9 +20,9 @@ main .wrap{padding-top:20px;padding-bottom:12px}
 .top-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 h1{font-size:18px;font-weight:700;margin:0;letter-spacing:-.02em;white-space:nowrap}
 .controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.pill-group{display:inline-flex;background:var(--chip);padding:3px;border-radius:999px}
+.pill-group{display:inline-flex;background:var(--card);border:1px solid var(--border);padding:2px;border-radius:999px}
 .pill-group button{border:none;background:transparent;color:var(--sub);font-size:12px;font-weight:500;padding:5px 12px;border-radius:999px;cursor:pointer;transition:.15s}
-.pill-group button.active{background:var(--card);color:var(--text);box-shadow:var(--shadow)}
+.pill-group button.active{background:var(--accent);color:#fff}
 .tab-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:0;flex-wrap:wrap}
 .search-wrap{position:relative;flex:0 0 360px;width:360px}
 @media(max-width:767px){.search-wrap{flex:1 1 100%;width:100%}}
@@ -40,13 +40,14 @@ h1{font-size:18px;font-weight:700;margin:0;letter-spacing:-.02em;white-space:now
 .tab .cnt{font-size:11px;opacity:.75}
 .meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 12px;font-size:12px;color:var(--sub);flex-wrap:wrap}
 .meta a{color:var(--accent);text-decoration:none}
-.meta-actions{display:inline-flex;align-items:center;gap:10px}
-.copy-lib-btn{border:1px solid var(--border);background:var(--card);color:var(--text);padding:3px 10px;border-radius:999px;font-size:12px;cursor:pointer;transition:.15s}
-.copy-lib-btn:hover{border-color:var(--accent);color:var(--accent)}
+.meta-actions{display:inline-flex;align-items:center}
+.copy-lib-btn{border:none;background:transparent;color:var(--accent);padding:0;font-size:12px;font-family:inherit;cursor:pointer}
+.copy-lib-btn:hover,.meta a:hover{opacity:.8}
+.meta-sep{margin:0 8px;color:var(--border);user-select:none}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px}
 @media(min-width:768px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:1024px){.grid{grid-template-columns:repeat(9,minmax(0,1fr));gap:14px}}
-.card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:12px 16px;display:flex;flex-direction:column;align-items:center;gap:12px;cursor:pointer;transition:transform .12s,border-color .15s,box-shadow .15s;user-select:none}
+.card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:8px 16px 12px;display:flex;flex-direction:column;align-items:center;gap:12px;cursor:pointer;transition:transform .12s,border-color .15s,box-shadow .15s;user-select:none}
 .card:hover{border-color:var(--accent);transform:translateY(-1px);box-shadow:var(--shadow)}
 .card:active{transform:scale(.96)}
 .card.copied{border-color:#34c759;box-shadow:0 0 0 2px rgba(52,199,89,.25)}
@@ -268,7 +269,7 @@ function createCard(item, libLabel) {
 }
 
 function renderGrid(lib, info) {
-  metaEl.innerHTML = '<span>' + info.title + ' · 共 ' + info.icons.length + ' 个图标（点击图标复制，双击 Tab 复制库 URL）</span>' + (lib.url ? '<span class="meta-actions"><button type="button" class="copy-lib-btn" id="copyLibBtn">复制库 URL</button><a href="' + lib.url + '" target="_blank" rel="noopener">查看源 JSON</a></span>' : '');
+  metaEl.innerHTML = '<span>' + info.title + ' · 共 ' + info.icons.length + ' 个图标（点击图标复制，双击 Tab 复制库 URL）</span>' + (lib.url ? '<span class="meta-actions"><button type="button" class="copy-lib-btn" id="copyLibBtn">复制库 URL</button><span class="meta-sep">丨</span><a href="' + lib.url + '" target="_blank" rel="noopener">查看源 JSON</a></span>' : '');
   const copyLibBtn = document.getElementById('copyLibBtn');
   if (copyLibBtn && lib.url) copyLibBtn.onclick = () => copyText(lib.url, lib.label + ' 图标库 URL');
   gridEl.className = 'grid ' + bgClass;
