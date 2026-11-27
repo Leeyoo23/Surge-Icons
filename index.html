@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Surge 图标库">
+<title>Surge 图标库</title>
+<style>
+:root{--bg:#111214;--card:#1c1d21;--text:#f5f5f7;--sub:#98989d;--border:rgba(255,255,255,.1);--accent:#2997ff;--chip:#2c2d33;--tile:#25262c;--shadow:0 1px 4px rgba(0,0,0,.3)}
+[data-theme="light"]{--bg:#ffffff;--card:#f5f5f5;--text:#1d1d1f;--sub:#6e6e73;--border:rgba(0,0,0,.08);--accent:#0071e3;--chip:#e8e8ed;--tile:#e8e8ed;--shadow:0 1px 3px rgba(0,0,0,.06)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;overflow:hidden}
+body{display:flex;flex-direction:column;height:100dvh;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif;line-height:1.4}
+header{flex:0 0 auto;z-index:20;background:var(--bg);border-bottom:1px solid var(--border)}
+main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:64px}
+.wrap{width:100%;max-width:1440px;margin:0 auto;padding:0 16px}
+header .wrap{padding:20px 16px}
+main .wrap{padding-top:20px;padding-bottom:12px}
+.top-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{font-size:18px;font-weight:700;margin:0;letter-spacing:-.02em;white-space:nowrap}
+.controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.pill-group{display:inline-flex;background:var(--chip);padding:3px;border-radius:999px}
+.pill-group button{border:none;background:transparent;color:var(--sub);font-size:12px;font-weight:500;padding:5px 12px;border-radius:999px;cursor:pointer;transition:.15s}
+.pill-group button.active{background:var(--card);color:var(--text);box-shadow:var(--shadow)}
+.tab-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:0;flex-wrap:wrap}
+.search-wrap{position:relative;flex:0 0 360px;width:360px}
+@media(max-width:767px){.search-wrap{flex:1 1 100%;width:100%}}
+.search-icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--sub);pointer-events:none}
+.search-input{width:100%;height:36px;padding:0 34px 0 36px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--text);font-size:13px;outline:none;transition:border-color .15s,box-shadow .15s;-webkit-appearance:none}
+.search-input::placeholder{color:var(--sub)}
+.search-input:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
+.search-input::-webkit-search-cancel-button{display:none}
+.clear-btn{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:24px;height:24px;border:none;border-radius:999px;background:var(--chip);color:var(--sub);font-size:14px;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center}
+.clear-btn.show{display:inline-flex}
+.tabs{display:flex;gap:8px;overflow-x:auto;flex:1;min-width:0;padding:0;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1px solid var(--border);background:var(--card);color:var(--text);padding:7px 13px;border-radius:999px;font-size:13px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.15s}
+.tab.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.tab .cnt{font-size:11px;opacity:.75}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 12px;font-size:12px;color:var(--sub);flex-wrap:wrap}
+.meta a{color:var(--accent);text-decoration:none}
+.meta-actions{display:inline-flex;align-items:center;gap:10px}
+.copy-lib-btn{border:1px solid var(--border);background:var(--card);color:var(--text);padding:3px 10px;border-radius:999px;font-size:12px;cursor:pointer;transition:.15s}
+.copy-lib-btn:hover{border-color:var(--accent);color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px}
+@media(min-width:768px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:1024px){.grid{grid-template-columns:repeat(9,minmax(0,1fr));gap:14px}}
+.card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:12px 16px;display:flex;flex-direction:column;align-items:center;gap:12px;cursor:pointer;transition:transform .12s,border-color .15s,box-shadow .15s;user-select:none}
+.card:hover{border-color:var(--accent);transform:translateY(-1px);box-shadow:var(--shadow)}
+.card:active{transform:scale(.96)}
+.card.copied{border-color:#34c759;box-shadow:0 0 0 2px rgba(52,199,89,.25)}
+.thumb{width:56px;height:56px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:transparent}
+.card-light .card{background:#f5f5f5;border-color:rgba(0,0,0,.06)}
+.card-light .card .name{color:#1d1d1f}
+.card-light .card .lib-badge{background:#e8e8ed;color:#6e6e73}
+.card-dark .card{background:#1c1d21;border-color:rgba(255,255,255,.1)}
+.card-dark .card .name{color:#f5f5f7}
+.thumb img{width:46px;height:46px;object-fit:contain;display:block}
+.name{font-size:13px;color:var(--text);text-align:center;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lib-badge{font-size:10px;color:var(--sub);background:var(--chip);padding:1px 6px;border-radius:999px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.state{text-align:center;padding:56px 16px;color:var(--sub);font-size:14px}
+.retry-btn{margin-top:12px;border:none;background:var(--accent);color:#fff;padding:8px 16px;border-radius:8px;font-size:13px;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:rgba(28,28,30,.92);color:#fff;padding:10px 16px;border-radius:12px;font-size:13px;max-width:90vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;pointer-events:none;transition:.2s;z-index:50;box-shadow:0 8px 24px rgba(0,0,0,.24)}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top-row">
+      <h1>Surge 图标库</h1>
+      <div class="controls">
+        <div class="pill-group" id="copyMode">
+          <button data-mode="url" class="active">仅 URL</button>
+          <button data-mode="param">icon-url=</button>
+        </div>
+        <div class="pill-group" id="bgMode">
+          <button data-bg="card-light">白卡</button>
+          <button data-bg="card-dark" class="active">深卡</button>
+        </div>
+      </div>
+    </div>
+    <div class="tab-bar">
+      <div class="tabs" id="tabs"></div>
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input class="search-input" id="searchInput" type="search" placeholder="全局搜索图标（按 / 聚焦）" autocomplete="off" spellcheck="false">
+        <button class="clear-btn" id="clearSearch" type="button" aria-label="清空搜索">×</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="meta" id="meta"></div>
+    <div class="grid card-dark" id="grid"></div>
+    <div class="state" id="state" style="display:none"></div>
+  </div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const LIBS = [
+  { id: 'scriptx', label: 'Script_X', url: 'https://raw.githubusercontent.com/chxm1023/Script_X/main/icon/icons.json' },
+  { id: 'orz-color', label: 'Orz-3 彩色', url: 'https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/orz-color.json' }, { name: 'Meta_RoundRect', url: 'https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/Meta_RoundRect.png' }, { name: 'Muse_Circle', url: 'https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/Muse_Circle.png' }, { name: 'Muse_RoundRect', url: 'https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/Muse_RoundRect.png' }, { name: 'Facebook_RoundRect', url: 'https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/Facebook_RoundRect.png' }, { name: 'Instagram_Orz3', url: 'https://raw.githubusercontent.com/Orz-3/mini/master/Color/Instagram.png' }, { name: 'Instagram_Qure', url: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Instagram.png' }, { name: 'Instagram_Dashboard', url: 'https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/instagram.png' }, { name: 'Instagram_Selfhst', url: 'https://raw.githubusercontent.com/selfhst/icons/main/png/instagram.png' }, { name: 'Facebook_Qure', url: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Facebook.png' }, { name: 'Facebook_Dashboard', url: 'https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/facebook.png' }] },
+  { id: 'orz-mini', label: 'Orz-3 黑白', url: 'https://raw.githubusercontent.com/Orz-3/mini/master/mini.json' },
+  { id: 'qure-color', label: 'Qure 彩色', url: 'https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor.json' },
+  { id: 'qure-all', label: 'Qure 全量', url: 'https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor-All.json' },
+  { id: 'qure-mini', label: 'Qure Mini', url: 'https://raw.githubusercontent.com/Koolson/Qure/master/Other/Quremini.json' }
+];
+const MAX_SEARCH_RESULTS = 240;
+const cache = {};
+const inflight = {};
+let activeId = LIBS[0].id;
+let copyFormat = 'url';
+let bgClass = 'card-dark';
+let searchQuery = '';
+let toastTimer = null;
+let searchTimer = null;
+
+const tabsEl = document.getElementById('tabs');
+const gridEl = document.getElementById('grid');
+const metaEl = document.getElementById('meta');
+const stateEl = document.getElementById('state');
+const toastEl = document.getElementById('toast');
+const searchInputEl = document.getElementById('searchInput');
+const clearSearchEl = document.getElementById('clearSearch');
+
+function showToast(msg) {
+  toastEl.textContent = msg;
+  toastEl.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+}
+
+function copyText(text, name) {
+  const done = () => showToast('已复制：' + name);
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+  } else {
+    fallbackCopy(text, done);
+  }
+}
+
+function fallbackCopy(text, onDone) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly', '');
+  ta.style.cssText = 'position:fixed;top:-9999px;left:-9999px;opacity:0';
+  document.body.appendChild(ta);
+  ta.focus();
+  ta.select();
+  ta.setSelectionRange(0, text.length);
+  try {
+    document.execCommand('copy');
+    onDone();
+  } catch (e) {
+    prompt('长按复制图标链接：', text);
+  }
+  document.body.removeChild(ta);
+}
+
+function parseIcons(data) {
+  const raw = Array.isArray(data) ? data : (Array.isArray(data.icons) ? data.icons : []);
+  return raw.map(item => {
+    const url = item.url || item.icon || item.src || '';
+    const file = url.split('/').pop().replace(/\.[^.]+$/, '');
+    const name = item.name || file || 'icon';
+    return { name, url, searchKey: (name + ' ' + file).toLowerCase() };
+  }).filter(x => x.url);
+}
+
+function fetchLib(lib, force = false) {
+  if (lib.icons) {
+    if (!cache[lib.id]) {
+      cache[lib.id] = {
+        title: lib.label,
+        icons: lib.icons.map(x => ({ name: x.name, url: x.url, searchKey: (x.name + " " + (x.kw || "")).toLowerCase() }))
+      };
+      renderTabs();
+    }
+    return Promise.resolve(cache[lib.id]);
+  }
+  if (!force && cache[lib.id]) return Promise.resolve(cache[lib.id]);
+  if (!force && inflight[lib.id]) return inflight[lib.id];
+  const p = fetch(lib.url, { cache: force ? 'reload' : 'default' })
+    .then(res => {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    })
+    .then(data => {
+      const icons = parseIcons(data);
+      cache[lib.id] = { title: data.name || lib.label, icons };
+      delete inflight[lib.id];
+      renderTabs();
+      return cache[lib.id];
+    })
+    .catch(err => {
+      delete inflight[lib.id];
+      throw err;
+    });
+  inflight[lib.id] = p;
+  return p;
+}
+
+function renderTabs() {
+  const isSearching = searchQuery.trim().length > 0;
+  tabsEl.innerHTML = '';
+  LIBS.forEach(lib => {
+    const btn = document.createElement('button');
+    btn.className = 'tab' + (!isSearching && lib.id === activeId ? ' active' : '');
+    const cnt = cache[lib.id] ? ' <span class="cnt">' + cache[lib.id].icons.length + '</span>' : '';
+    btn.innerHTML = lib.label + cnt;
+    if (lib.url) btn.title = '双击复制库 URL：' + lib.url;
+    btn.ondblclick = () => { if (lib.url) copyText(lib.url, lib.label + ' 图标库 URL'); };
+    btn.onclick = () => {
+      activeId = lib.id;
+      if (searchQuery.trim()) {
+        searchQuery = '';
+        searchInputEl.value = '';
+        clearSearchEl.classList.remove('show');
+      }
+      renderTabs();
+      loadAndRender(lib);
+    };
+    tabsEl.appendChild(btn);
+  });
+}
+
+async function loadAndRender(lib, force = false) {
+  if (!force && cache[lib.id]) {
+    renderGrid(lib, cache[lib.id]);
+    return;
+  }
+  gridEl.innerHTML = '';
+  metaEl.innerHTML = '<span>正在拉取 ' + lib.label + '…</span>';
+  stateEl.style.display = 'block';
+  stateEl.innerHTML = '加载中…';
+  try {
+    const info = await fetchLib(lib, force);
+    if (!searchQuery.trim() && activeId === lib.id) {
+      renderGrid(lib, info);
+    }
+  } catch (err) {
+    if (!searchQuery.trim() && activeId === lib.id) {
+      stateEl.style.display = 'block';
+      stateEl.innerHTML = '加载失败（' + err.message + '），请确认已开启代理可访问 GitHub Raw。<br><button class="retry-btn" id="retryBtn">重新加载</button>';
+      document.getElementById('retryBtn').onclick = () => loadAndRender(lib, true);
+    }
+  }
+}
+
+function createCard(item, libLabel) {
+  const card = document.createElement('div');
+  card.className = 'card';
+  card.title = (libLabel ? '[' + libLabel + '] ' : '') + item.name + '\n' + item.url;
+  const badgeHtml = libLabel ? '<div class="lib-badge"></div>' : '';
+  card.innerHTML = '<div class="thumb"><img loading="lazy" decoding="async" src="' + item.url + '" alt="' + item.name.replace(/"/g, '&quot;') + '"></div><div class="name"></div>' + badgeHtml;
+  card.querySelector('.name').textContent = item.name;
+  if (libLabel) card.querySelector('.lib-badge').textContent = libLabel;
+  card.onclick = () => {
+    const out = copyFormat === 'param' ? 'icon-url=' + item.url : item.url;
+    copyText(out, item.name);
+    card.classList.add('copied');
+    setTimeout(() => card.classList.remove('copied'), 900);
+  };
+  return card;
+}
+
+function renderGrid(lib, info) {
+  metaEl.innerHTML = '<span>' + info.title + ' · 共 ' + info.icons.length + ' 个图标（点击图标复制，双击 Tab 复制库 URL）</span>' + (lib.url ? '<span class="meta-actions"><button type="button" class="copy-lib-btn" id="copyLibBtn">复制库 URL</button><a href="' + lib.url + '" target="_blank" rel="noopener">查看源 JSON</a></span>' : '');
+  const copyLibBtn = document.getElementById('copyLibBtn');
+  if (copyLibBtn && lib.url) copyLibBtn.onclick = () => copyText(lib.url, lib.label + ' 图标库 URL');
+  gridEl.className = 'grid ' + bgClass;
+  gridEl.innerHTML = '';
+  if (!info.icons.length) {
+    stateEl.style.display = 'block';
+    stateEl.textContent = '该图标库暂无图标';
+    return;
+  }
+  stateEl.style.display = 'none';
+  const frag = document.createDocumentFragment();
+  info.icons.forEach(item => frag.appendChild(createCard(item, null)));
+  gridEl.appendChild(frag);
+}
+
+function renderSearchResults() {
+  const q = searchQuery.trim().toLowerCase();
+  if (!q) {
+    const lib = LIBS.find(l => l.id === activeId) || LIBS[0];
+    renderTabs();
+    loadAndRender(lib);
+    return;
+  }
+  const terms = q.split(/\s+/).filter(Boolean);
+  const loadedLibs = LIBS.filter(l => cache[l.id]);
+  const matches = [];
+  loadedLibs.forEach(lib => {
+    cache[lib.id].icons.forEach(item => {
+      if (terms.every(t => item.searchKey.includes(t))) {
+        matches.push({ item, libLabel: lib.label });
+      }
+    });
+  });
+
+  const loadingHint = loadedLibs.length < LIBS.length
+    ? '（正在同步其余图标库 ' + loadedLibs.length + '/' + LIBS.length + '…）'
+    : '（已检索全部 ' + LIBS.length + ' 个图标库）';
+  const shown = matches.slice(0, MAX_SEARCH_RESULTS);
+  const limitHint = matches.length > MAX_SEARCH_RESULTS ? '，仅展示前 ' + MAX_SEARCH_RESULTS + ' 个' : '';
+
+  metaEl.innerHTML = '<span>全局搜索 “' + q.replace(/</g, '&lt;') + '” · 找到 ' + matches.length + ' 个图标' + limitHint + ' ' + loadingHint + '</span>';
+  gridEl.className = 'grid ' + bgClass;
+  gridEl.innerHTML = '';
+
+  if (!shown.length) {
+    stateEl.style.display = 'block';
+    stateEl.textContent = loadedLibs.length < LIBS.length ? '正在检索全部图标库…' : '未找到匹配的图标，试试更短的关键词';
+    return;
+  }
+  stateEl.style.display = 'none';
+  const frag = document.createDocumentFragment();
+  shown.forEach(m => frag.appendChild(createCard(m.item, m.libLabel)));
+  gridEl.appendChild(frag);
+}
+
+function triggerGlobalSearch() {
+  renderTabs();
+  renderSearchResults();
+  const missing = LIBS.filter(l => !cache[l.id]);
+  if (missing.length) {
+    missing.forEach(lib => {
+      fetchLib(lib).then(() => {
+        if (searchQuery.trim()) renderSearchResults();
+      }).catch(() => {});
+    });
+  }
+}
+
+searchInputEl.addEventListener('input', () => {
+  searchQuery = searchInputEl.value;
+  clearSearchEl.classList.toggle('show', searchQuery.length > 0);
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(triggerGlobalSearch, 80);
+});
+
+clearSearchEl.onclick = () => {
+  searchQuery = '';
+  searchInputEl.value = '';
+  clearSearchEl.classList.remove('show');
+  searchInputEl.focus();
+  renderSearchResults();
+};
+
+document.addEventListener('keydown', e => {
+  if ((e.key === '/' && document.activeElement !== searchInputEl) || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k')) {
+    e.preventDefault();
+    searchInputEl.focus();
+    searchInputEl.select();
+  } else if (e.key === 'Escape' && document.activeElement === searchInputEl) {
+    if (searchInputEl.value) {
+      searchQuery = '';
+      searchInputEl.value = '';
+      clearSearchEl.classList.remove('show');
+      renderSearchResults();
+    } else {
+      searchInputEl.blur();
+    }
+  }
+});
+
+document.querySelectorAll('#copyMode button').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('#copyMode button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    copyFormat = btn.dataset.mode;
+  };
+});
+document.querySelectorAll('#bgMode button').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('#bgMode button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    bgClass = btn.dataset.bg;
+    gridEl.className = 'grid ' + bgClass;
+    document.documentElement.setAttribute('data-theme', bgClass === 'card-light' ? 'light' : 'dark');
+  };
+});
+
+renderTabs();
+loadAndRender(LIBS[0]);
+</script>
+</body>
+</html>
