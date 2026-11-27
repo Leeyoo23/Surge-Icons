@@ -7,13 +7,27 @@
 <meta name="apple-mobile-web-app-title" content="Surge 图标库">
 <title>Surge 图标库</title>
 <style>
-:root{--bg:#111214;--card:#1c1d21;--text:#f5f5f7;--sub:#98989d;--border:rgba(255,255,255,.1);--accent:#2997ff;--chip:#2c2d33;--tile:#25262c;--shadow:0 1px 4px rgba(0,0,0,.3)}
-[data-theme="light"]{--bg:#ffffff;--card:#f5f5f5;--text:#1d1d1f;--sub:#6e6e73;--border:rgba(0,0,0,.08);--accent:#0071e3;--chip:#e8e8ed;--tile:#e8e8ed;--shadow:0 1px 3px rgba(0,0,0,.06)}
+:root{--bg:#0b0c10;--card:rgba(26,28,34,.68);--text:#f5f5f7;--sub:#a1a1aa;--border:rgba(255,255,255,.1);--accent:#2997ff;--chip:rgba(255,255,255,.12);--tile:transparent;--shadow:0 4px 16px rgba(0,0,0,.22)}
+[data-theme="light"]{--bg:#f6f7fb;--card:rgba(255,255,255,.72);--text:#1d1d1f;--sub:#6e6e73;--border:rgba(0,0,0,.08);--accent:#0071e3;--chip:rgba(0,0,0,.07);--tile:transparent;--shadow:0 4px 16px rgba(0,0,0,.05)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;margin:0;overflow:hidden}
 body{display:flex;flex-direction:column;height:100dvh;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif;line-height:1.4}
-header{flex:0 0 auto;z-index:20;background:var(--bg);border-bottom:1px solid var(--border)}
-main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:64px}
+header{position:relative;flex:0 0 auto;z-index:20;background:color-mix(in srgb,var(--bg) 68%,transparent);backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%);border-bottom:1px solid var(--border)}
+main{position:relative;z-index:1;flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:64px}
+.ambient-bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ambient-bg i{position:absolute;border-radius:50%;filter:blur(110px);opacity:.24;will-change:transform}
+[data-theme="light"] .ambient-bg i{opacity:.18}
+.ambient-bg .a1{width:46vw;height:46vw;max-width:640px;max-height:640px;background:#02defc;top:-14%;left:-8%;animation:amb1 20s ease-in-out infinite alternate}
+.ambient-bg .a2{width:42vw;height:42vw;max-width:580px;max-height:580px;background:#7ffe00;top:12%;right:-10%;animation:amb2 24s ease-in-out infinite alternate}
+.ambient-bg .a3{width:40vw;height:40vw;max-width:560px;max-height:560px;background:#fc0197;bottom:-16%;left:18%;animation:amb3 22s ease-in-out infinite alternate}
+.ambient-bg .a4{width:38vw;height:38vw;max-width:520px;max-height:520px;background:#f66315;bottom:10%;right:14%;animation:amb4 26s ease-in-out infinite alternate}
+.ambient-bg .a5{width:34vw;height:34vw;max-width:480px;max-height:480px;background:#fdf301;top:38%;left:36%;opacity:.14;animation:amb5 28s ease-in-out infinite alternate}
+[data-theme="light"] .ambient-bg .a5{opacity:.11}
+@keyframes amb1{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(12vw,10vh,0) scale(1.12)}}
+@keyframes amb2{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(-14vw,14vh,0) scale(1.08)}}
+@keyframes amb3{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(14vw,-12vh,0) scale(1.15)}}
+@keyframes amb4{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(-10vw,-14vh,0) scale(1.1)}}
+@keyframes amb5{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(-8vw,8vh,0) scale(1.18)}}
 .wrap{width:100%;max-width:1440px;margin:0 auto;padding:0 16px}
 header .wrap{padding:24px 16px}
 main .wrap{padding-top:22px;padding-bottom:22px}
@@ -64,15 +78,17 @@ h1{font-size:20px;font-weight:700;margin:0;letter-spacing:-.02em;white-space:now
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px}
 @media(min-width:768px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:1024px){.grid{grid-template-columns:repeat(9,minmax(0,1fr));gap:14px}}
-.card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:8px 16px 12px;display:flex;flex-direction:column;align-items:center;gap:12px;cursor:pointer;transition:transform .12s,border-color .15s,box-shadow .15s;user-select:none}
-.card:hover{border-color:var(--accent);transform:translateY(-1px);box-shadow:var(--shadow)}
+.card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:8px 16px 12px;display:flex;flex-direction:column;align-items:center;gap:12px;cursor:pointer;transition:transform .16s cubic-bezier(.2,.8,.2,1),border-color .18s,background .18s,box-shadow .18s;user-select:none}
+.card:hover{border-color:color-mix(in srgb,var(--accent) 65%,transparent);transform:translateY(-2px)}
 .card:active{transform:scale(.96)}
-.card.copied{border-color:#34c759;box-shadow:0 0 0 2px rgba(52,199,89,.25)}
+.card.copied{border-color:#34c759;box-shadow:0 0 0 2px rgba(52,199,89,.28)}
 .thumb{width:56px;height:56px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:transparent}
-.card-light .card{background:#f5f5f5;border-color:rgba(0,0,0,.06)}
+.card-light .card{background:rgba(255,255,255,.72);border-color:rgba(0,0,0,.06);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 4px 16px rgba(0,0,0,.04)}
+.card-light .card:hover{background:rgba(255,255,255,.92);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.08)}
 .card-light .card .name{color:#1d1d1f}
-.card-light .card .lib-badge{background:#e8e8ed;color:#6e6e73}
-.card-dark .card{background:#1c1d21;border-color:rgba(255,255,255,.1)}
+.card-light .card .lib-badge{background:rgba(0,0,0,.06);color:#6e6e73}
+.card-dark .card{background:rgba(24,25,30,.64);border-color:rgba(255,255,255,.09);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 4px 16px rgba(0,0,0,.22)}
+.card-dark .card:hover{background:rgba(34,36,44,.78);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 10px 26px rgba(0,0,0,.32)}
 .card-dark .card .name{color:#f5f5f7}
 .thumb img{width:46px;height:46px;object-fit:contain;display:block}
 .name{font-size:13px;color:var(--text);text-align:center;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -84,6 +100,7 @@ h1{font-size:20px;font-weight:700;margin:0;letter-spacing:-.02em;white-space:now
 </style>
 </head>
 <body>
+<div class="ambient-bg" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i><i class="a4"></i><i class="a5"></i></div>
 <header>
   <div class="wrap">
     <div class="top-row">
