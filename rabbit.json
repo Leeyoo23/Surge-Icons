@@ -1,0 +1,186 @@
+{
+  "name": "Rabbit",
+  "description": "Copied from Rabbit-Spec/Surge/Conf/icon",
+  "icons": [
+    {
+      "name": "AIGC",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/AIGC.png"
+    },
+    {
+      "name": "Apple_Arcade",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Apple_Arcade.png"
+    },
+    {
+      "name": "Bilibili",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Bilibili.png"
+    },
+    {
+      "name": "ChatGPT",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/ChatGPT.png"
+    },
+    {
+      "name": "ChinaMedia",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/ChinaMedia.png"
+    },
+    {
+      "name": "Clash_Verge_Dark",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Clash_Verge_Dark.png"
+    },
+    {
+      "name": "Clash_Verge_Light",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Clash_Verge_Light.png"
+    },
+    {
+      "name": "ClashX",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/ClashX.png"
+    },
+    {
+      "name": "Country-Australia",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Country-Australia.png"
+    },
+    {
+      "name": "Country-China",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Country-China.png"
+    },
+    {
+      "name": "Country-France",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Country-France.png"
+    },
+    {
+      "name": "Country-Germany",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Country-Germany.png"
+    },
+    {
+      "name": "Country-Hong_Kong",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Country-Hong_Kong.png"
+    },
+    {
+      "name": "Country-Japan",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Country-Japan.png"
+    },
+    {
+      "name": "Country-Singapore",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Country-Singapore.png"
+    },
+    {
+      "name": "Country-South_Korea",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Country-South_Korea.png"
+    },
+    {
+      "name": "Country-United_Kingdom",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Country-United_Kingdom.png"
+    },
+    {
+      "name": "Country-United_States",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Country-United_States.png"
+    },
+    {
+      "name": "Disney",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Disney.png"
+    },
+    {
+      "name": "Game",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Game.png"
+    },
+    {
+      "name": "GlobalMedia",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/GlobalMedia.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Google.png"
+    },
+    {
+      "name": "Home",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Home.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Instagram.png"
+    },
+    {
+      "name": "iQIYI",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/iQIYI.png"
+    },
+    {
+      "name": "Meta",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Meta.png"
+    },
+    {
+      "name": "Microsoft",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Microsoft.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Netflix.png"
+    },
+    {
+      "name": "PayPal",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/PayPal.png"
+    },
+    {
+      "name": "Pokemon-Dratini",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Pokemon-Dratini.png"
+    },
+    {
+      "name": "Pokemon-Mew",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Pokemon-Mew.png"
+    },
+    {
+      "name": "Pokemon-Pikachu",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Pokemon-Pikachu.png"
+    },
+    {
+      "name": "Pokemon-Togepi",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Pokemon-Togepi.png"
+    },
+    {
+      "name": "Proxy-kendeji",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Proxy-kendeji.png"
+    },
+    {
+      "name": "Proxy",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Proxy.png"
+    },
+    {
+      "name": "Select",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Select.png"
+    },
+    {
+      "name": "Shadowrocket",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Shadowrocket.png"
+    },
+    {
+      "name": "Shadowrocket_Dark",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Shadowrocket_Dark.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Spotify.png"
+    },
+    {
+      "name": "Surge",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Surge.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Telegram.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/TikTok.png"
+    },
+    {
+      "name": "WhatsApp",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/WhatsApp.png"
+    },
+    {
+      "name": "Windows",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/Windows.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/rabbit/YouTube.png"
+    }
+  ]
+}
