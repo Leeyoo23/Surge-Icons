@@ -1,0 +1,106 @@
+{
+  "name": "leeyoo",
+  "description": "Custom hand-drawn 120x120 Surge policy group icons",
+  "icons": [
+    {
+      "name": "ACL",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/ACL@3x.png"
+    },
+    {
+      "name": "AIControl",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/AIControl@3x.png"
+    },
+    {
+      "name": "Adobe",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Adobe@3x.png"
+    },
+    {
+      "name": "America",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/America@3x.png"
+    },
+    {
+      "name": "Antigravity",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Antigravity@3x.png"
+    },
+    {
+      "name": "Apple",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Apple@3x.png"
+    },
+    {
+      "name": "Claude",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Claude@3x.png"
+    },
+    {
+      "name": "Copilot",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Copilot@3x.png"
+    },
+    {
+      "name": "Decode",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Decode@3x.png"
+    },
+    {
+      "name": "England",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/England@3x.png"
+    },
+    {
+      "name": "Gemini",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Gemini@3x.png"
+    },
+    {
+      "name": "Global",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Global@3x.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Google@3x.png"
+    },
+    {
+      "name": "HKTW",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/HKTW@3x.png"
+    },
+    {
+      "name": "Hongkang",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Hongkang@3x.png"
+    },
+    {
+      "name": "Japan",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Japan@3x.png"
+    },
+    {
+      "name": "Korea",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Korea@3x.png"
+    },
+    {
+      "name": "Media",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Media@3x.png"
+    },
+    {
+      "name": "Meta",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Meta@3x.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Netflix@3x.png"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/OpenAI@3x.png"
+    },
+    {
+      "name": "Singapore",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Singapore@3x.png"
+    },
+    {
+      "name": "Social",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Social@3x.png"
+    },
+    {
+      "name": "Tailscale",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Tailscale@3x.png"
+    },
+    {
+      "name": "Taiwan",
+      "url": "https://raw.githubusercontent.com/Leeyoo23/Surge-Icons/main/custom/Taiwan@3x.png"
+    }
+  ]
+}
